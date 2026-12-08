@@ -30,7 +30,7 @@ html{background:var(--bg);scroll-padding-top:env(safe-area-inset-top,0px)}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Archivo","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;min-height:100vh}
 .wrap{max-width:880px;margin:0 auto;padding:0 20px}
 .top{background:var(--header);color:#FFFFFF;border-bottom:4px solid var(--accent)}
-.head{display:grid;grid-template-columns:1fr auto 1fr;gap:16px 24px;align-items:center;padding-top:36px;padding-bottom:28px}
+.head{position:relative;display:grid;grid-template-columns:1fr auto 1fr;gap:16px 24px;align-items:center;padding-top:36px;padding-bottom:28px}
 .head>div:first-child{grid-column:2;text-align:center}
 h1{font-size:2.6rem;line-height:1.05;font-weight:800;letter-spacing:-.02em;margin:0 0 10px}
 h2{font-size:1.3rem;line-height:1.2;margin:0 0 4px;font-weight:800}
@@ -131,8 +131,11 @@ dialog::backdrop{background:rgba(0,0,0,.65)}
   .wrap{padding-left:14px;padding-right:14px}
   .head{grid-template-columns:1fr;justify-items:center;gap:12px;padding-top:24px;padding-bottom:20px}
   .head>div:first-child,.head-tools{grid-column:1}
-  .head-tools{justify-content:center;flex-wrap:wrap}
-  .stats{justify-content:center}
+  .head-tools{width:100%;justify-content:center;flex-wrap:wrap}
+  .theme-toggle{position:absolute;top:14px;right:14px;width:48px;height:48px;min-height:48px;padding:0;border:0;border-radius:0;background:transparent}
+  .theme-toggle svg{width:26px;height:26px}
+  .stats{width:100%;justify-content:center;flex-wrap:nowrap;gap:8px}
+  .stat{flex:1;min-width:0;justify-content:center;padding:8px}
   h1{font-size:2rem}
   .stat{padding:8px 12px}
   input,select,textarea{font-size:16px}
@@ -141,7 +144,7 @@ dialog::backdrop{background:rgba(0,0,0,.65)}
   .day{min-height:50px}
   .kv{grid-template-columns:1fr}
 }
-@media (max-width:420px){h1{font-size:1.7rem}.stat{width:100%;justify-content:center}.tabs button{font-size:.9rem}}
+@media (max-width:420px){h1{font-size:1.7rem}.stat{width:auto;justify-content:center}.tabs button{font-size:.9rem}}
 </style>
 </head>
 <body>
