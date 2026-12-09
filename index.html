@@ -445,7 +445,7 @@ function loadToday(){
     var n = $('todayNotice');
     var box = $('todayPending'); box.textContent = '';
     if (state.user.admin && j.pending.length) {
-      $('todayNoticeTitle').textContent = j.pending.length + ' yet to submit today (' + longDate(state.today) + ')';
+      $('todayNoticeTitle').textContent = j.pending.length + ' PENDING TODAY (' + longDate(state.today) + ')';
       j.pending.forEach(function(p){ box.appendChild(el('span', 'chip soft', p.name)); });
       n.hidden = false;
     } else { n.hidden = true; }
